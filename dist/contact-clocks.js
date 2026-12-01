@@ -11,6 +11,13 @@ const contactClocks = Array.from(document.querySelectorAll("[data-timezone]"), (
   })
 }));
 
+const yearTitle = document.querySelector("#year-progress-title");
+const yearCard = yearTitle.parentElement;
+const yearBar = yearCard.querySelector("progress");
+const yearPercent = yearCard.querySelector(".year-percent");
+const yearElapsed = yearCard.querySelector(".year-elapsed");
+const bengaluruYear = new Intl.DateTimeFormat("en", { timeZone: "Asia/Kolkata", year: "numeric" });
+
 function updateContactClocks() {
   const now = new Date();
   for (const { clock, time, format } of contactClocks) {
@@ -24,6 +31,17 @@ function updateContactClocks() {
     clock.style.setProperty("--minutes", `${minute * 6 + second / 10}deg`);
     clock.style.setProperty("--seconds", `${second * 6}deg`);
   }
+  const year = Number(bengaluruYear.format(now));
+  const start = Date.parse(`${year}-01-01T00:00:00+05:30`);
+  const end = Date.parse(`${year + 1}-01-01T00:00:00+05:30`);
+  const elapsed = now - start;
+  const percent = elapsed / (end - start) * 100;
+  const days = Math.floor(elapsed / 86400000);
+  const clock = new Date(elapsed % 86400000).toISOString().slice(11, 19);
+  yearTitle.textContent = `${year} progress`;
+  yearBar.value = percent;
+  yearPercent.textContent = `${(Math.floor(percent * 100) / 100).toFixed(2)}%`;
+  yearElapsed.textContent = `${days} ${days === 1 ? "day" : "days"} · ${clock}`;
   setTimeout(updateContactClocks, 1000 - now.getTime() % 1000);
 }
 

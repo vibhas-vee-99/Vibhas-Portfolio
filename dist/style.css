@@ -278,12 +278,25 @@ h3 { font-size: clamp(3.2rem, 5.8vw, 6.15rem); margin-block: .15em .3em; }
 .contact-backup { margin-top: .75rem; }
 .contact-backup summary { cursor: pointer; font-weight: 700; width: fit-content; text-decoration: underline; text-underline-offset: .2em; }
 .contact-backup a { display: inline-block; margin-top: .4rem; overflow-wrap: anywhere; text-underline-offset: .2em; }
-.world-clocks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.65rem, 2vw, 1.75rem); padding-inline: clamp(.75rem, 3vw, 2.5rem); margin-bottom: clamp(2.5rem, 6vw, 5.5rem); }
-.city-clock { display: grid; justify-items: center; align-content: start; grid-template-rows: auto 1fr auto; gap: clamp(.65rem, 2vw, 1.35rem); padding: clamp(.85rem, 3vw, 2.5rem); background: #fff0ce; border: 2px solid var(--ink); border-radius: clamp(1rem, 2.5vw, 2rem); box-shadow: 5px 5px var(--ink); text-align: center; }
-.city-clock h2 { align-self: center; font-size: clamp(1.35rem, 3.15vw, 3rem); line-height: .95; }
+.world-clocks { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(.65rem, 2vw, 1.75rem); padding-inline: clamp(.75rem, 3vw, 2.5rem); margin-bottom: clamp(2.5rem, 6vw, 5.5rem); }
+.city-clock, .year-card { padding: clamp(.75rem, 2vw, 1.5rem); border: 2px solid var(--ink); border-radius: clamp(1rem, 2.5vw, 2rem); box-shadow: 5px 5px var(--ink); text-align: center; }
+.city-clock { display: grid; justify-items: center; grid-template-rows: minmax(2.2em, auto) 1fr auto; gap: .65rem; background: #fff0ce; }
+.city-clock h2, .year-card h2 { align-self: center; font-size: clamp(1.15rem, 2.35vw, 2rem); line-height: .95; }
+.year-card { display: grid; align-content: center; justify-items: center; gap: .65rem; background: #a5df9e; }
+.year-percent { margin: 0; font: 700 clamp(1.5rem, 4vw, 3rem)/1 var(--mono); font-variant-numeric: tabular-nums; }
+.year-caption { margin: 0; font: 600 .75rem/1.35 var(--mono); }
+.year-elapsed { margin: 0; font: 600 .875rem/1.4 var(--mono); font-variant-numeric: tabular-nums; }
+.year-card progress { width: min(100%, 20rem); height: 1.1rem; border: 2px solid var(--ink); border-radius: 1rem; overflow: hidden; appearance: none; background: #39734d; accent-color: white; }
+.year-card progress::-webkit-progress-bar { background: #39734d; }
+.year-card progress::-webkit-progress-value { background: white; }
+.year-card progress::-moz-progress-bar { background: white; }
+@media (max-width: 600px) {
+  .world-clocks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .year-card { order: 1; grid-column: 1 / -1; }
+}
 .city-clock time { padding: .35rem .6rem; background: var(--paper); border-radius: 2rem; font: 600 clamp(.75rem, 1.25vw, 1.05rem)/1.35 var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .clock-face {
-  position: relative; isolation: isolate; width: min(100%, clamp(6.5rem, 23vw, 20rem)); aspect-ratio: 1; border-radius: 50%;
+  position: relative; isolation: isolate; width: min(100%, clamp(5rem, 15vw, 11rem)); aspect-ratio: 1; border-radius: 50%;
   background: radial-gradient(circle, #fff 29%, var(--coral) 30% 40%, #fff 41%);
 }
 .clock-face::before {

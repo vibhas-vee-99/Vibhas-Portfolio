@@ -9,9 +9,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=project-details">
+  <link rel="stylesheet" href="style.css?v=year-elapsed">
   <script src="motion.js?v=water-ripple" defer></script>
-  <script src="contact-clocks.js" defer></script>
+  <script src="contact-clocks.js?v=year-elapsed" defer></script>
 </head>
 <body id="top">
   <header class="header shell">
@@ -271,7 +271,7 @@
         </article>
       </div>
     </section>
-    <section class="world-clocks" id="clocks" aria-label="Local times">
+    <section class="world-clocks" id="clocks" aria-label="Local times and year progress">
       <div class="city-clock" data-timezone="Asia/Kolkata" data-zone-label="IST">
         <h2>Bengaluru</h2>
         <div class="clock-face" aria-hidden="true">
@@ -280,6 +280,13 @@
           <span class="clock-hand clock-second"></span>
         </div>
         <time></time>
+      </div>
+      <div class="year-card">
+        <h2 id="year-progress-title">Year progress</h2>
+        <p class="year-percent"></p>
+        <progress aria-labelledby="year-progress-title" max="100"></progress>
+        <p class="year-elapsed"></p>
+        <p class="year-caption">Elapsed in Bengaluru time</p>
       </div>
       <div class="city-clock" data-timezone="America/Los_Angeles">
         <h2>San Francisco</h2>
