@@ -276,13 +276,8 @@ h3 { font-size: clamp(3.2rem, 5.8vw, 6.15rem); margin-block: .15em .3em; }
 .instagram-caption { margin-inline-start: auto; opacity: 0; translate: -.25rem 0; font: 600 .75rem/1.2 var(--mono); letter-spacing: normal; text-align: end; text-transform: none; transition: opacity .18s ease, translate .18s ease; }
 .instagram-link:is(:hover, :focus-visible) .instagram-caption { opacity: 1; translate: 0; }
 .contact-backup { margin-top: .75rem; }
-.contact-gate summary, .contact-backup summary { cursor: pointer; font-weight: 700; }
-.contact-backup summary { width: fit-content; text-decoration: underline; text-underline-offset: .2em; }
+.contact-backup summary { cursor: pointer; font-weight: 700; width: fit-content; text-decoration: underline; text-underline-offset: .2em; }
 .contact-backup a { display: inline-block; margin-top: .4rem; overflow-wrap: anywhere; text-underline-offset: .2em; }
-.contact-status { margin-block: .65rem; line-height: 1.5; }
-.contact-challenge { width: min(100%, 19rem); }
-.contact-gate[hidden], .contact-gate [hidden] { display: none; }
-.contact-value { display: inline-block; font-weight: 700; overflow-wrap: anywhere; text-underline-offset: .2em; }
 .world-clocks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.65rem, 2vw, 1.75rem); padding-inline: clamp(.75rem, 3vw, 2.5rem); margin-bottom: clamp(2.5rem, 6vw, 5.5rem); }
 .city-clock { display: grid; justify-items: center; align-content: start; grid-template-rows: auto 1fr auto; gap: clamp(.65rem, 2vw, 1.35rem); padding: clamp(.85rem, 3vw, 2.5rem); background: #fff0ce; border: 2px solid var(--ink); border-radius: clamp(1rem, 2.5vw, 2rem); box-shadow: 5px 5px var(--ink); text-align: center; }
 .city-clock h2 { align-self: center; font-size: clamp(1.35rem, 3.15vw, 3rem); line-height: .95; }
