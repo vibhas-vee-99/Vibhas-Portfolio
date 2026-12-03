@@ -279,7 +279,7 @@ h3 { font-size: clamp(3.2rem, 5.8vw, 6.15rem); margin-block: .15em .3em; }
 .contact-backup { margin-top: .75rem; }
 .contact-backup summary { font-weight: 700; width: fit-content; text-decoration: underline; text-underline-offset: .2em; }
 .contact-backup a { display: inline-block; margin-top: .4rem; overflow-wrap: anywhere; text-underline-offset: .2em; }
-.world-clocks { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(.65rem, 2vw, 1.75rem); padding-inline: clamp(.75rem, 3vw, 2.5rem); margin-bottom: clamp(2.5rem, 6vw, 5.5rem); }
+.world-clocks { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(.65rem, 2vw, 1.75rem); margin-bottom: clamp(2.5rem, 6vw, 5.5rem); }
 .city-clock, .year-card { padding: clamp(.75rem, 2vw, 1.5rem); border: 2px solid var(--ink); border-radius: clamp(1rem, 2.5vw, 2rem); box-shadow: 5px 5px var(--ink); text-align: center; }
 .city-clock { display: grid; justify-items: center; grid-template-rows: minmax(2.2em, auto) 1fr auto; gap: .65rem; background: #ffbb80; color: var(--ink); }
 .city-clock h2, .year-card h2 { align-self: center; font-size: clamp(1.15rem, 2.35vw, 2rem); line-height: .95; }
