@@ -232,7 +232,6 @@ function syncMotion() {
   if (!shouldMove()) stopWaterRipple();
   document.documentElement.classList.toggle("motion-paused", motionPaused);
   motionToggle.hidden = motion.matches;
-  motionToggle.setAttribute("aria-pressed", String(motionPaused));
   motionToggle.textContent = motionPaused ? "Resume motion" : "Pause motion";
   resetPhone();
   scheduleHeadline();

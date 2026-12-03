@@ -9,9 +9,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=year-elapsed">
-  <script src="motion.js?v=water-ripple" defer></script>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css?v=matching-clocks">
+  <script src="motion.js?v=frontend-fixes" defer></script>
   <script src="contact-clocks.js?v=year-elapsed" defer></script>
+  <script src="career-status.js" defer></script>
 </head>
 <body id="top">
   <header class="header shell">
@@ -26,10 +28,22 @@
       <a href="#work">Work</a>
       <a href="#stack">Stack</a>
       <a href="#about">Contact</a>
-      <button class="motion-toggle" type="button" aria-pressed="false" hidden>Pause motion</button>
+      <div class="display-controls">
+        <button class="motion-toggle" type="button" hidden>Pause motion</button>
+        <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode" hidden>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14A8.8 8.8 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg>
+        </button>
+      </div>
     </nav>
   </header>
   <main>
+    <div class="shell">
+      <p class="career-status" hidden>
+        <span class="online-dot" aria-hidden="true"></span>
+        <span>Currently · <strong id="career-status-text"></strong></span>
+      </p>
+    </div>
     <section class="hero shell" aria-labelledby="intro">
       <div class="intro">
         <div class="status-tags">
@@ -240,9 +254,9 @@
         <article class="skills-card" aria-label="Technical skills" data-reveal>
           <dl>
             <div><dt>Languages</dt><dd><ul class="tech-tags" role="list"><li>C++</li><li>Java</li><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li></ul></dd></div>
-            <div><dt>Web</dt><dd><ul class="tech-tags" role="list"><li>MERN</li><li>MongoDB</li><li>Express</li><li>React</li><li>Node.js</li><li>Next.js</li></ul></dd></div>
-            <div><dt>AI</dt><dd><ul class="tech-tags" role="list"><li>Python</li><li>Ollama</li><li>Groq</li><li>Document Q&amp;A</li><li>Vector search</li></ul></dd></div>
-            <div><dt>Data &amp; tools</dt><dd><ul class="tech-tags" role="list"><li>PostgreSQL</li><li>Prisma</li><li>SQLite</li><li>Git</li><li>Docker</li></ul></dd></div>
+            <div><dt>Frameworks &amp; libraries</dt><dd><ul class="tech-tags" role="list"><li>Next.js</li><li>React</li><li>Node.js</li><li>Tailwind CSS</li><li>Prisma</li><li>Redux</li></ul></dd></div>
+            <div><dt>Databases</dt><dd><ul class="tech-tags" role="list"><li>PostgreSQL (Neon)</li><li>MySQL</li><li>MongoDB</li></ul></dd></div>
+            <div><dt>Development tools &amp; platforms</dt><dd><ul class="tech-tags" role="list"><li>Git</li><li>GitHub</li><li>VS Code</li><li>LLM integration</li><li>Linux</li><li>Postman</li><li>Docker</li><li>AWS</li></ul></dd></div>
           </dl>
         </article>
         <article class="education-card" data-reveal>
