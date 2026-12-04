@@ -77,10 +77,10 @@ em { display: inline-block; font-style: normal; background: var(--coral); paddin
 .intro .button.secondary { background: #343039; color: white; }
 .phone-stage { position: relative; display: grid; justify-items: center; padding: .75rem 0 1.5rem; perspective: 850px; }
 @media (width > 760px) {
-  .phone-stage { inset-block-start: calc(-1 * clamp(1.25rem, 2.75vw, 2.75rem)); }
+  .phone-stage { --phone-width: 18rem; inset-block-start: calc(-1 * clamp(1.25rem, 2.75vw, 2.75rem)); }
 }
 .phone {
-  width: min(calc(100% - 1.5rem), 21rem); padding: 8px; border-radius: 2.45rem;
+  width: min(calc(100% - 1.5rem), var(--phone-width, 21rem)); padding: 8px; border-radius: 2.45rem;
   border: 2px solid #58565b; background: #151517;
   box-shadow: 14px 20px 36px #1c27283a;
   transform: rotate(4deg) rotateX(var(--phone-x, 0deg)) rotateY(var(--phone-y, 0deg));
