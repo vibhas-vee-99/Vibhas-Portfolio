@@ -69,7 +69,7 @@ h1 > span { display: block; line-height: .95; }
 }
 em { display: inline-block; font-style: normal; background: var(--coral); padding: 0 .09em .09em; transform: rotate(-3deg); }
 .hero h1 em, #highlights-title > em { background: #66ed98; color: #111; }
-#hire-title > em { background: var(--yellow); color: #111; }
+#hire-title > em { background: #ff963e; color: #111; }
 .hero h1 .cycle { background: var(--lilac); transform: rotate(2deg); white-space: nowrap; }
 .lede { max-width: 34ch; margin-bottom: 1.5rem; font-size: clamp(1.05rem, 1.7vw, 1.26rem); line-height: 1.5; }
 .button { display: inline-block; width: fit-content; padding: .68rem 1.1rem; background: var(--ink); color: white; border: 2px solid var(--ink); border-radius: 2rem; font-weight: 700; text-decoration: none; }
@@ -175,6 +175,8 @@ h2 { font-size: clamp(3.3rem, 7.5vw, 7rem); }
   margin-bottom: .5em;
 }
 .education-card h3, .education-grade { margin-top: .85rem; }
+.education-card { display: flex; flex-direction: column; justify-content: space-evenly; gap: 1.25rem; text-align: center; }
+.education-card h3, .education-card .education-grade { margin-top: 0; }
 .work em { background: var(--lilac); }
 .project { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); overflow: hidden; border: 2px solid; border-radius: 16px; box-shadow: 5px 5px 0 var(--ink); }
 .project + .project { margin-top: 1.2rem; }
@@ -512,3 +514,4 @@ h3 { font-size: clamp(3.2rem, 5.8vw, 6.15rem); margin-block: .15em .3em; }
 [data-theme="dark"] .wordmark img { content: url("assets/vk-dark.svg"); }
 
 [data-theme="dark"] .intro-label { background: #b5e6cf; color: #17382b; }
+[data-theme="dark"] .motion-toggle { background: #fff; color: #171419; }
