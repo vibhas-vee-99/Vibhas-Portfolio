@@ -137,6 +137,20 @@ em { display: inline-block; font-style: normal; background: var(--coral); paddin
 }
 
 .work { padding-block: clamp(4rem, 8vw, 8rem); }
+.minor-projects { margin-top: clamp(4rem, 7vw, 7rem); }
+.minor-projects .project-card { display: grid; align-items: center; padding: 0; overflow: hidden; }
+.game-copy { min-width: 0; padding: clamp(1rem, 2.3vw, 1.75rem); }
+.game-copy .actions { margin-top: .75rem; }
+.game-slideshow { min-width: 0; align-self: stretch; background: #f8f6f1; color: #161616; }
+.game-controls { display: flex; flex-wrap: wrap; gap: .35rem; padding: .65rem; }
+.game-controls button { border: 1px solid currentColor; border-radius: 2rem; padding: .4rem .65rem; background: transparent; color: inherit; font: 600 .8rem var(--mono); }
+.game-controls button[aria-pressed="true"] { background: var(--cyan); color: #111; }
+.game-preview { display: block; width: 100%; height: auto; }
+[data-theme="dark"] .game-slideshow { background: #121217; color: #faf6ff; }
+@media (min-width: 761px) {
+  .minor-projects .project-card { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+  .game-slideshow { border-inline-start: 2px solid var(--ink); }
+}
 h2 { font-size: clamp(3.3rem, 7.5vw, 7rem); }
 .work h2, .section-space h2 { margin-bottom: clamp(1.75rem, 4vw, 3.5rem); }
 .section-space { padding-block: clamp(4rem, 7vw, 7rem); }

@@ -9,8 +9,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <script src="game-preview.js?v=split-preview" defer></script>
   <script src="theme.js"></script>
-  <link rel="stylesheet" href="style.css?v=slimmer-phone">
+  <link rel="stylesheet" href="style.css?v=split-preview">
   <script src="motion.js?v=frontend-fixes" defer></script>
   <script src="contact-clocks.js?v=year-elapsed" defer></script>
   <script src="career-status.js" defer></script>
@@ -237,6 +238,38 @@
           </details>
         </article>
       </div>
+      <section class="minor-projects" id="minor-projects" aria-labelledby="minor-projects-title">
+        <h2 id="minor-projects-title">Minor <em>projects.</em></h2>
+        <article class="project-card workflow" data-reveal>
+          <div class="game-copy">
+            <p class="eyebrow">Browser games</p>
+            <h3>Vee Gaming Zone</h3>
+            <p>Race to the last square in Snakes &amp; Ladders, bring your pieces home in Ludo, or play a timed game of chess.</p>
+            <ul class="tech-tags" aria-label="Technologies" role="list">
+              <li>Next.js</li><li>React</li><li>TypeScript</li><li>chess.js</li>
+            </ul>
+            <div class="actions">
+              <a class="button" href="https://veegamingzone.vercel.app/">Live app</a>
+              <a href="https://github.com/vibhas-vee-99/Vee-Gaming-Zone">Source</a>
+            </div>
+            <details class="project-details">
+              <summary class="button secondary"><span>Show more</span><span>Show less</span></summary>
+              <ul>
+                <li>Ludo supports two to four seats with computer opponents. Star squares protect pieces from capture, and the final move needs an exact roll.</li>
+                <li>Each chess player has a separate clock. Tests cover timeouts, special moves, checkmate, and repeated positions.</li>
+              </ul>
+            </details>
+          </div>
+          <div class="game-slideshow" aria-label="Game previews">
+            <div class="game-controls" role="group" aria-label="Choose a game preview">
+              <button type="button" aria-pressed="true" data-game="vee-gaming-zone">Snakes &amp; Ladders</button>
+              <button type="button" aria-pressed="false" data-game="vee-chess">Chess</button>
+              <button type="button" aria-pressed="false" data-game="vee-ludo">Ludo</button>
+            </div>
+            <img class="game-preview" width="900" height="740" alt="Snakes &amp; Ladders game preview">
+          </div>
+        </article>
+      </section>
     </section>
     <div class="band band-stack" aria-hidden="true">
       <div class="band-track">
