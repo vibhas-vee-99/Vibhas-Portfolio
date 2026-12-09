@@ -12,7 +12,8 @@
   function render() {
     const button = buttons[current];
     const suffix = root.dataset.theme === "dark" ? "-dark" : "";
-    image.src = "assets/" + button.dataset.game + suffix + ".jpg";
+    const revision = suffix ? "?v=black" : button.dataset.game === "vee-chess" ? "?v=full" : "";
+    image.src = "assets/" + button.dataset.game + suffix + ".jpg" + revision;
     image.alt = button.textContent + " game preview";
     buttons.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
   }
