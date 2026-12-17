@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Vibhas Kumar, software engineer. Explore Singularity, Binary Visuals, SensAI, and NodeFlow AI.">
+  <meta name="description" content="Vibhas Kumar, software engineer. Explore Singularity, Binary Visuals, NextRole, and NodeFlow AI.">
   <title>Vibhas Kumar — Software Engineer</title>
   <link rel="icon" type="image/svg+xml" href="assets/vk.svg?v=3">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -201,22 +201,22 @@
       </article>
       </div>
       <div class="project-grid">
-        <article class="project-card career" data-reveal>
+        <article class="project-card career" id="nextrole" data-reveal>
           <p class="eyebrow">AI career coach</p>
-          <h3>SensAI</h3>
-          <p>Build résumés, generate cover letters, and prepare for interviews with quizzes and AI voice mock interviews tailored to your résumé and target role.</p>
+          <h3>NextRole</h3>
+          <p>Practice a voice interview with an AI interviewer who tailors questions to your résumé and target role, asks follow-ups, and gives feedback at the end.</p>
           <ul class="tech-tags" aria-label="Technologies" role="list">
-            <li>Next.js</li><li>Prisma</li><li>PostgreSQL</li><li>Groq</li><li>Inngest</li>
+            <li>Next.js</li><li>Prisma</li><li>PostgreSQL</li><li>Groq</li><li>Whisper</li><li>Inngest</li>
           </ul>
           <div class="actions">
-            <a class="button" href="https://sens-ai-pro-vkangkances-projects.vercel.app/">Live app</a>
+            <a class="button" href="https://nextrole-coach.vercel.app/">Live app</a>
             <a href="https://github.com/vibhas-vee-99/Sens-AI">Source</a>
           </div>
           <details class="project-details">
             <summary class="button secondary"><span>See more</span><span>See less</span></summary>
             <ul>
-              <li>The dashboard covers 50+ industries. Interview quizzes let users pick a topic and difficulty, and scores persist in PostgreSQL.</li>
-              <li><strong>AI voice interviews.</strong> Choose a role, focus, difficulty, and duration. Answer spoken questions aloud or by typing, get follow-up questions, and review feedback at the end.</li>
+              <li><strong>Voice interviews.</strong> Upload a résumé PDF, paste the text, or pick a saved version. Set the focus, difficulty, and duration, then answer aloud or switch to typing.</li>
+              <li><strong>Job preparation.</strong> Compare your résumé with a job posting, tailor a cover letter, and take quizzes on the skills you want to practice.</li>
               <li><strong>Refreshing insights in the background.</strong> I scheduled Groq-generated industry updates with Inngest and stored the results in PostgreSQL so returning users can read the saved insights without waiting for a fresh AI response.</li>
             </ul>
           </details>
@@ -314,7 +314,7 @@
       <div class="highlight-grid">
         <article class="highlight highlight-code" data-reveal>
           <h3>I build end to end.</h3>
-          <p>For SensAI, I built the résumé editor and PDF export, then moved longer AI requests into background jobs so they could finish.</p>
+          <p>For NextRole, I connected the browser’s speech tools to Groq Whisper so candidates can hear questions, answer aloud, and switch to typing mid-interview.</p>
         </article>
         <article class="highlight highlight-hackathon" data-reveal>
           <h3>I make AI inspectable.</h3>
