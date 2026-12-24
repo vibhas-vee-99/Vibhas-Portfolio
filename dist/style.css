@@ -143,6 +143,7 @@ em { display: inline-block; font-style: normal; background: var(--coral); paddin
 .filter-copy .actions, .filter-copy .tech-tags { margin: 0; }
 .filter-copy p:last-child { font-size: .85rem; }
 .minor-projects .project-card { display: block; padding: 0; overflow: hidden; background: #ff963e; }
+#email-spam-eliminator { background: #76efb5; }
 .game-panel { display: grid; gap: 1rem; padding: 0 1rem 1rem; }
 .game-copy { min-width: 0; }
 .game-copy .actions { margin-top: .75rem; }
@@ -503,6 +504,7 @@ h3 { font-size: clamp(3.2rem, 5.8vw, 6.15rem); margin-block: .15em .3em; }
 [data-theme="dark"] :is(.highlight-hackathon, .singularity-copy) { background: #40217d; border-color: #ad81ff; }
 [data-theme="dark"] :is(.education-card, .highlight-nqt, .workflow) { background: #03434f; border-color: #30d7d9; }
 [data-theme="dark"] .minor-projects .project-card { background: #823908; border-color: #ff963e; }
+[data-theme="dark"] #email-spam-eliminator { background: #084b36; border-color: #76efb5; }
 [data-theme="dark"] :is(.career, .about) { background: #640e35; border-color: #ff678e; }
 [data-theme="dark"] .about { outline: 1px solid #ff678e; }
 [data-theme="dark"] .skills-card { background: #56348b; border-color: #b998ff; }
