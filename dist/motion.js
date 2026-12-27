@@ -266,10 +266,25 @@ new IntersectionObserver(([entry]) => {
   schedulePhoneMessage();
 }).observe(hero);
 
+function animateCount(counter) {
+  if (!shouldMove()) return;
+  const total = Number(counter.textContent);
+  const start = performance.now();
+
+  function update(now) {
+    const progress = shouldMove() ? Math.min(1, (now - start) / 1100) : 1;
+    counter.textContent = Math.floor(total * (1 - (1 - progress) ** 3));
+    if (progress < 1) requestAnimationFrame(update);
+  }
+
+  update(start);
+}
+
 const revealObserver = new IntersectionObserver((entries) => {
   for (const entry of entries) {
     if (!entry.isIntersecting) continue;
     entry.target.classList.add("revealed");
+    entry.target.querySelectorAll("[data-count]").forEach(animateCount);
     revealObserver.unobserve(entry.target);
   }
 }, { threshold: .12 });
